@@ -1,0 +1,1362 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ВИА — доступность входов · Краснодар</title>
+<meta name="description" content="Интерактивная карта доступности входов в общественные здания Краснодара для людей с нарушениями двигательной системы.">
+<meta name="theme-color" content="#f5f5f7">
+
+<!-- ===== ИКОНКА САЙТА (точная копия твоего логотипа) ===== -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='162 162 930 930'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23d8dfe3'/%3E%3Cstop offset='1' stop-color='%23c4cdd2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='162' y='162' width='930' height='930' rx='220' fill='url(%23g)'/%3E%3Cg fill='%23162c39'%3E%3Ccircle cx='625' cy='432' r='50'/%3E%3Cpath d='M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z'/%3E%3Cpath d='M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z'/%3E%3Cpath d='M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z'/%3E%3Cpath d='M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z'/%3E%3Cpath d='M 550 630 A 155 155 0 1 0 707 817' fill='none' stroke='%23162c39' stroke-width='60' stroke-linecap='round'/%3E%3Cpath d='M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='162 162 930 930'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23d8dfe3'/%3E%3Cstop offset='1' stop-color='%23c4cdd2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='162' y='162' width='930' height='930' rx='220' fill='url(%23g)'/%3E%3Cg fill='%23162c39'%3E%3Ccircle cx='625' cy='432' r='50'/%3E%3Cpath d='M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z'/%3E%3Cpath d='M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z'/%3E%3Cpath d='M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z'/%3E%3Cpath d='M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z'/%3E%3Cpath d='M 550 630 A 155 155 0 1 0 707 817' fill='none' stroke='%23162c39' stroke-width='60' stroke-linecap='round'/%3E%3Cpath d='M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="manifest" href='data:application/manifest+json,{"name":"ВИА — доступность входов","short_name":"ВИА","start_url":"/","display":"standalone","background_color":"#f5f5f7","theme_color":"#f5f5f7","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27162 162 930 930%27%3E%3Crect x=%27162%27 y=%27162%27 width=%27930%27 height=%27930%27 rx=%27220%27 fill=%27%23cfd6da%27/%3E%3Ccircle cx=%27625%27 cy=%27432%27 r=%2750%27 fill=%27%23162c39%27/%3E%3Cpath d=%27M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z%27 fill=%27%23162c39%27/%3E%3Cpath d=%27M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z%27 fill=%27%23162c39%27/%3E%3Cpath d=%27M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z%27 fill=%27%23162c39%27/%3E%3Cpath d=%27M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z%27 fill=%27%23162c39%27/%3E%3Cpath d=%27M 550 630 A 155 155 0 1 0 707 817%27 fill=%27none%27 stroke=%27%23162c39%27 stroke-width=%2760%27 stroke-linecap=%27round%27/%3E%3Cpath d=%27M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z%27 fill=%27%23162c39%27/%3E%3C/svg%3E","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}]}'>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="ВИА — доступность входов · Краснодар">
+<meta property="og:description" content="Интерактивная карта доступности входов в общественные здания Краснодара.">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='162 162 930 930'%3E%3Crect x='162' y='162' width='930' height='930' rx='220' fill='%23cfd6da'/%3E%3Ccircle cx='625' cy='432' r='50' fill='%23162c39'/%3E%3Cpath d='M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z' fill='%23162c39'/%3E%3Cpath d='M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z' fill='%23162c39'/%3E%3Cpath d='M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z' fill='%23162c39'/%3E%3Cpath d='M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z' fill='%23162c39'/%3E%3Cpath d='M 550 630 A 155 155 0 1 0 707 817' fill='none' stroke='%23162c39' stroke-width='60' stroke-linecap='round'/%3E%3Cpath d='M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z' fill='%23162c39'/%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='162 162 930 930'%3E%3Crect x='162' y='162' width='930' height='930' rx='220' fill='%23cfd6da'/%3E%3Ccircle cx='625' cy='432' r='50' fill='%23162c39'/%3E%3Cpath d='M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z' fill='%23162c39'/%3E%3Cpath d='M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z' fill='%23162c39'/%3E%3Cpath d='M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z' fill='%23162c39'/%3E%3Cpath d='M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z' fill='%23162c39'/%3E%3Cpath d='M 550 630 A 155 155 0 1 0 707 817' fill='none' stroke='%23162c39' stroke-width='60' stroke-linecap='round'/%3E%3Cpath d='M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z' fill='%23162c39'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<style>
+[hidden]{display:none!important}
+:root{
+  --bg-light:#f5f5f7; --bg-dark:#0a0a0c;
+  --fg-light:#1d1d1f; --fg-dark:#f5f5f7;
+  --fg-soft-light:#3a3a3c; --fg-soft-dark:#d1d1d6;
+  --muted-light:#6e6e73; --muted-dark:#98989d;
+  --surface-light:#ffffff; --surface-dark:#1c1c1e;
+  --surface-2-light:#eceef2; --surface-2-dark:#2c2c2e;
+  --glass-light:rgba(255,255,255,.9); --glass-dark:rgba(24,24,28,.88);
+  --glass-border-light:rgba(0,0,0,.1); --glass-border-dark:rgba(255,255,255,.14);
+  --line-light:rgba(0,0,0,.1); --line-dark:rgba(255,255,255,.12);
+  --accent-light:#0066cc; --accent-dark:#4da3ff;
+  --accent-bg-light:#0066cc; --accent-bg-dark:#0066cc;
+  --accent-soft-light:rgba(0,102,204,.12); --accent-soft-dark:rgba(77,163,255,.16);
+  --ok-text-light:#1f7a3a; --ok-text-dark:#4cd964;
+  --warn-text-light:#b25000; --warn-text-dark:#ffb340;
+  --danger-text-light:#c62828; --danger-text-dark:#ff6b6b;
+  --unknown-text-light:#6e6e73; --unknown-text-dark:#98989d;
+  --pin-ok:#1f7a3a; --pin-warn:#f5a623; --pin-danger:#c62828; --pin-unknown:#6e6e73;
+  --shadow-light:0 8px 28px rgba(15,23,42,.12),0 2px 6px rgba(15,23,42,.06);
+  --shadow-dark:0 10px 34px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.35);
+
+  color-scheme:light dark;
+  --bg:var(--bg-light); --fg:var(--fg-light); --fg-soft:var(--fg-soft-light);
+  --muted:var(--muted-light); --surface:var(--surface-light); --surface-2:var(--surface-2-light);
+  --glass:var(--glass-light); --glass-border:var(--glass-border-light);
+  --line:var(--line-light); --accent:var(--accent-light); --accent-bg:var(--accent-bg-light);
+  --accent-soft:var(--accent-soft-light);
+  --ok-text:var(--ok-text-light); --warn-text:var(--warn-text-light);
+  --danger-text:var(--danger-text-light); --unknown-text:var(--unknown-text-light);
+  --shadow:var(--shadow-light);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --safe-t:env(safe-area-inset-top,0px);
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:var(--bg-dark); --fg:var(--fg-dark); --fg-soft:var(--fg-soft-dark);
+    --muted:var(--muted-dark); --surface:var(--surface-dark); --surface-2:var(--surface-2-dark);
+    --glass:var(--glass-dark); --glass-border:var(--glass-border-dark);
+    --line:var(--line-dark); --accent:var(--accent-dark); --accent-bg:var(--accent-bg-dark);
+    --accent-soft:var(--accent-soft-dark);
+    --ok-text:var(--ok-text-dark); --warn-text:var(--warn-text-dark);
+    --danger-text:var(--danger-text-dark); --unknown-text:var(--unknown-text-dark);
+    --shadow:var(--shadow-dark);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:var(--bg-dark); --fg:var(--fg-dark); --fg-soft:var(--fg-soft-dark);
+  --muted:var(--muted-dark); --surface:var(--surface-dark); --surface-2:var(--surface-2-dark);
+  --glass:var(--glass-dark); --glass-border:var(--glass-border-dark);
+  --line:var(--line-dark); --accent:var(--accent-dark); --accent-bg:var(--accent-bg-dark);
+  --accent-soft:var(--accent-soft-dark);
+  --ok-text:var(--ok-text-dark); --warn-text:var(--warn-text-dark);
+  --danger-text:var(--danger-text-dark); --unknown-text:var(--unknown-text-dark);
+  --shadow:var(--shadow-dark);
+  color-scheme:dark;
+}
+:root[data-theme="light"]{ color-scheme:light; }
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;width:100%;overflow:hidden}
+body{
+  font:15px/1.45 var(--font);
+  background:var(--bg); color:var(--fg);
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+button,input,select{font:inherit;color:inherit;background:none;border:0;outline:none}
+button{cursor:pointer}
+:focus-visible{outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 45%,transparent)}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-100px;z-index:100;background:var(--accent-bg);color:#fff;padding:10px 14px;border-radius:10px;transition:top .2s}
+.skip:focus{top:12px}
+
+/* КАРТА */
+#map{position:fixed;inset:0;z-index:0}
+#mapCanvas{position:absolute;inset:0}
+.maplibregl-ctrl-attrib{
+  font-size:10px!important;
+  background:var(--glass)!important;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-radius:8px!important;
+  color:var(--muted)!important;
+  border:1px solid var(--glass-border)!important;
+  padding:2px 7px!important;
+}
+.maplibregl-ctrl-attrib a{color:var(--muted)!important}
+@media (max-width:768px){
+  .maplibregl-ctrl-bottom-right{bottom:calc(72px + var(--safe-b))!important}
+}
+
+/* ЛОКАТОР */
+.user-loc-wrap{position:relative;width:52px;height:52px;display:grid;place-items:center;pointer-events:none}
+.user-loc-pulse{position:absolute;width:50px;height:50px;border-radius:50%;background:rgba(10,132,255,.22);animation:locPulse 2.4s var(--ease) infinite}
+.user-loc-pulse-2{position:absolute;width:50px;height:50px;border-radius:50%;background:rgba(10,132,255,.14);animation:locPulse 2.4s var(--ease) 1.2s infinite}
+.user-loc-halo{position:absolute;width:34px;height:34px;border-radius:50%;background:rgba(10,132,255,.2);border:1px solid rgba(10,132,255,.35)}
+.user-loc-core{position:relative;width:18px;height:18px;border-radius:50%;background:#0a84ff;border:3px solid #fff;box-shadow:0 2px 12px rgba(10,132,255,.8),0 0 0 1px rgba(0,0,0,.12)}
+@keyframes locPulse{0%{transform:scale(.7);opacity:.85}75%{transform:scale(1.65);opacity:0}100%{transform:scale(1.65);opacity:0}}
+
+/* ВЕРХНЯЯ ПАНЕЛЬ */
+.topbar{position:fixed;top:calc(12px + var(--safe-t));left:12px;right:12px;z-index:30;display:flex;align-items:center;gap:8px;pointer-events:none}
+.topbar>*{pointer-events:auto;min-width:0}
+.brand-pill{display:flex;align-items:center;gap:8px;height:46px;padding:0 14px 0 8px;background:var(--glass);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid var(--glass-border);border-radius:999px;box-shadow:var(--shadow);font-weight:800;font-size:16px;letter-spacing:-.02em;flex:none}
+.brand-icon{width:30px;height:30px;flex:none;overflow:hidden;border-radius:8px}
+.search-pill{flex:1;min-width:0;max-width:420px;position:relative;height:46px;background:var(--glass);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid var(--glass-border);border-radius:999px;box-shadow:var(--shadow);display:flex;align-items:center}
+.search-pill svg{position:absolute;left:14px;width:17px;height:17px;color:var(--muted);pointer-events:none}
+.search-pill input{width:100%;min-width:0;height:100%;padding:0 38px 0 40px;border-radius:999px;font-size:16px;color:var(--fg);background:transparent}
+.search-pill input::placeholder{color:var(--muted)}
+.search-clear{position:absolute;right:6px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--muted);font-size:18px;line-height:1}
+.search-clear:hover{background:var(--surface-2);color:var(--fg)}
+.top-actions{margin-left:auto;display:flex;gap:8px;flex:none}
+.circle-btn{width:46px;height:46px;border-radius:50%;background:var(--glass);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid var(--glass-border);box-shadow:var(--shadow);display:grid;place-items:center;color:var(--fg);flex:none;transition:transform .2s var(--ease)}
+.circle-btn:hover{background:var(--surface);transform:translateY(-1px)}
+.circle-btn:active{transform:scale(.93)}
+.circle-btn svg{width:19px;height:19px}
+@media (max-width:768px){.about-top-btn{display:none}.brand-pill span{display:inline}.brand-pill{height:44px;padding:0 10px 0 6px;font-size:14px}.brand-icon{width:26px;height:26px;border-radius:7px}.search-pill{height:44px}.circle-btn{width:44px;height:44px}}
+
+/* ЦЕНТР УПРАВЛЕНИЯ */
+.control-center{position:fixed;left:12px;top:calc(70px + var(--safe-t));z-index:20;width:224px;max-width:calc(100vw - 24px);padding:10px;border-radius:20px;background:var(--glass);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--glass-border);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;overflow:hidden}
+body.demo-on .control-center{top:calc(116px + var(--safe-t))}
+.cc-row{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.cc-btn{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;min-width:0;padding:9px;border-radius:16px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:12px;font-weight:700;color:var(--fg);text-align:left;transition:transform .18s var(--ease),background .2s}
+.cc-btn:hover{background:var(--surface);transform:translateY(-1px)}
+.cc-btn:active{transform:scale(.96)}
+.cc-ic{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent-bg);color:#fff;flex:none}
+.cc-ic svg{width:14px;height:14px}
+.cc-btn .cc-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.cc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.cc-stat{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:7px 2px;border-radius:14px;background:var(--surface-2);border:1px solid var(--glass-border);min-width:0;transition:transform .18s var(--ease),background .2s}
+.cc-stat:hover{transform:translateY(-1px);background:var(--surface)}
+.cc-stat:active{transform:scale(.95)}
+.cc-stat .val{font-size:16px;font-weight:800;line-height:1.1}
+.cc-stat .cap{font-size:11px;color:var(--muted);margin-top:2px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.cc-stat.ok .val{color:var(--ok-text)}.cc-stat.warn .val{color:var(--warn-text)}.cc-stat.danger .val{color:var(--danger-text)}
+.cc-stats-empty{padding:8px 10px;border-radius:14px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:12px;font-weight:600;color:var(--muted);text-align:center}
+.cc-demo{padding:8px 10px;border-radius:14px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:12px;font-weight:600;color:var(--fg);text-align:center;transition:background .2s}
+.cc-demo:hover{background:var(--surface)}
+.cc-demo[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+@media (max-width:768px){
+  .control-center{left:12px;right:12px;width:auto;top:calc(66px + var(--safe-t));padding:6px;border-radius:999px;flex-direction:row;align-items:center;justify-content:flex-start;gap:6px}
+  body.demo-on .control-center{top:calc(112px + var(--safe-t))}
+  .cc-row{display:flex;gap:6px;flex:none}
+  .cc-btn{flex-direction:row;align-items:center;padding:0 12px;height:44px;border-radius:999px;font-size:12px;gap:6px}
+  .cc-ic{width:24px;height:24px}.cc-ic svg{width:13px;height:13px}
+  .cc-stats,.cc-stats-empty,.cc-demo{display:none}
+}
+
+/* КНОПКИ КАРТЫ */
+.map-fabs{position:fixed;right:12px;bottom:calc(86px + var(--safe-b));z-index:20;display:flex;flex-direction:column;gap:8px}
+.map-fab{width:44px;height:44px;border-radius:50%;background:var(--glass);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid var(--glass-border);box-shadow:var(--shadow);display:grid;place-items:center;color:var(--fg);transition:transform .15s var(--ease)}
+.map-fab:hover{background:var(--surface)}.map-fab:active{transform:scale(.92)}
+.map-fab svg{width:19px;height:19px}
+@media (min-width:769px){.map-fabs{right:16px;bottom:20px}}
+
+/* ДОК */
+.dock{position:fixed;left:50%;bottom:calc(12px + var(--safe-b));transform:translateX(-50%);width:calc(100% - 24px);max-width:480px;z-index:26;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px;background:var(--glass);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--glass-border);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.dock-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;height:54px;padding:0 4px;border-radius:16px;font-size:11px;font-weight:600;color:var(--muted);transition:all .22s var(--ease);overflow:hidden}
+.dock-btn svg{width:19px;height:19px;flex:none}
+.dock-btn span{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock-btn:hover{color:var(--fg);background:var(--surface-2)}
+.dock-btn.active{background:var(--accent-bg);color:#fff}
+@media (min-width:769px){
+  .dock{width:auto;max-width:none;display:flex;gap:4px;border-radius:999px}
+  .dock-btn{flex-direction:row;gap:7px;height:44px;padding:0 16px;border-radius:999px;font-size:13px}
+}
+@media (max-width:380px){
+  .dock-btn{padding:0 2px;font-size:10px;gap:2px;letter-spacing:-.2px}
+  .dock-btn svg{width:17px;height:17px}
+}
+
+/* ШТОРКА КАТАЛОГА */
+.sheet{
+  position:fixed;left:10px;right:10px;bottom:calc(76px + var(--safe-b));
+  max-width:480px;margin:0 auto;z-index:28;
+  background:var(--surface);border:1px solid var(--glass-border);
+  border-radius:20px;box-shadow:var(--shadow);padding:12px;
+  max-height:min(calc(100dvh - 84px - var(--safe-b)),560px);
+  overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  transform:translateY(120%);opacity:0;visibility:hidden;
+  transition:transform .35s var(--ease),opacity .25s,visibility .35s;
+}
+.sheet.open{transform:translateY(0);opacity:1;visibility:visible}
+.sheet-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.sheet-top h2{font-size:18px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet-close{width:44px;height:44px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;color:var(--muted);flex:none}
+.sheet-close:hover{background:var(--surface);color:var(--fg)}
+.filters-area{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.filter-row{display:flex;gap:8px;align-items:center}
+.select-wrap{flex:1;min-width:0;position:relative}
+.select-wrap select{width:100%;height:40px;padding:0 32px 0 10px;border-radius:12px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:15px;color:var(--fg);appearance:none}
+.select-wrap::after{content:"▾";position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;font-size:12px}
+.reset-btn{height:40px;padding:0 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:12px;font-weight:700;color:var(--fg);white-space:nowrap}
+.reset-btn:hover{background:var(--surface)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:32px;padding:0 12px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;font-size:12px;font-weight:600;color:var(--fg-soft);white-space:nowrap}
+.chip.active{background:var(--accent-bg);color:#fff}
+.more-filters{font-size:12px}
+.more-filters summary{cursor:pointer;color:var(--muted);font-weight:600;padding:4px 0}
+.more-filters .check{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:13px;color:var(--fg)}
+.more-filters input[type="checkbox"]{width:18px;height:18px;accent-color:var(--accent-bg)}
+.list-count{font-size:12px;color:var(--muted);margin-bottom:6px}
+.list-wrap{overflow:visible}
+.list{list-style:none;display:flex;flex-direction:column;gap:7px;width:100%}
+.result{width:100%;max-width:100%;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--surface-2);border:1px solid transparent;text-align:left;transition:background .2s,transform .15s;overflow:hidden}
+.result:hover{background:var(--surface);border-color:var(--glass-border)}
+.result .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.result .body{flex:1;min-width:0;overflow:hidden}
+.result .name{display:block;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.result .addr{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.result .status-text{display:block;font-size:11px;font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.result .status-text.accessible{color:var(--ok-text)}
+.result .status-text.partial{color:var(--warn-text)}
+.result .status-text.unavailable{color:var(--danger-text)}
+.result .status-text.unknown{color:var(--unknown-text)}
+.result .chev{flex:none;opacity:.5;color:var(--muted)}
+.empty-state{padding:24px 14px;text-align:center;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.empty-state strong{color:var(--fg);font-size:14.5px}
+.empty-btn{padding:9px 16px;border-radius:999px;background:var(--accent-bg);color:#fff;font-weight:700;font-size:13px}
+.empty-btn.secondary{background:var(--surface-2);color:var(--fg);border:1px solid var(--glass-border)}
+@media (min-width:769px){
+  .sheet{left:auto;right:16px;top:76px;bottom:16px;width:380px;max-width:calc(100vw - 32px);max-height:none;margin:0;transform:translateX(110%)}
+  .sheet.open{transform:translateX(0)}
+}
+@media (max-width:768px) and (max-height:600px){
+  .sheet{left:6px;right:6px;bottom:calc(70px + var(--safe-b));max-height:calc(100dvh - 76px - var(--safe-b))}
+  .cc-btn{padding:0 10px;height:40px}
+}
+
+/* ДИАЛОГИ */
+dialog.card-dialog{border:0;padding:0;background:transparent;color:var(--fg);max-width:none;max-height:none;margin:0;position:fixed;inset:auto 0 0 0;width:100%;height:auto}
+dialog.card-dialog::backdrop{background:rgba(0,0,0,.42);backdrop-filter:blur(2px)}
+.dialog-inner{background:var(--surface);border:1px solid var(--glass-border);border-radius:20px 20px 0 0;max-height:88dvh;overflow-y:auto;overflow-x:hidden;padding:14px 18px calc(18px + var(--safe-b));box-shadow:var(--shadow);overscroll-behavior:contain}
+dialog[open] .dialog-inner{animation:sheetUp .3s var(--ease)}
+@keyframes sheetUp{from{transform:translateY(24px);opacity:.6}to{transform:translateY(0);opacity:1}}
+@media (min-width:769px){
+  dialog.card-dialog{inset:76px 16px auto auto;width:420px;max-width:calc(100vw - 32px);height:auto}
+  .dialog-inner{border-radius:16px;max-height:calc(100dvh - 92px)}
+  dialog[open] .dialog-inner{animation:slideIn .28s var(--ease)}
+  @keyframes slideIn{from{transform:translateX(20px);opacity:.6}to{transform:translateX(0);opacity:1}}
+}
+.card-head{display:flex;align-items:flex-start;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.card-head h2{font-size:19px;font-weight:800;letter-spacing:-.02em;flex:1;min-width:0;line-height:1.2;overflow-wrap:anywhere}
+.card-close{width:44px;height:44px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;color:var(--muted);flex:none}
+.card-close:hover{background:var(--surface);color:var(--fg)}
+.status-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:700;background:var(--surface-2);margin-bottom:10px}
+.status-badge .dot{width:8px;height:8px;border-radius:50%}
+.card-address-row{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.card-address{font-size:14px;font-weight:600;flex:1;min-width:0;overflow-wrap:anywhere}
+.copy-btn{height:36px;padding:0 12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--glass-border);font-size:12px;font-weight:700;color:var(--fg);flex:none}
+.copy-btn:hover{background:var(--surface)}
+.metrics-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.metric{padding:9px 10px;border-radius:12px;background:var(--surface-2);border:1px solid var(--glass-border)}
+.metric-label{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.metric-value{font-size:14px;font-weight:600;margin-top:3px;overflow-wrap:anywhere}
+.more{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.more summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--fg);padding:6px 0}
+.more dl{display:grid;gap:0}
+.more dt{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding-top:9px;border-top:1px solid var(--line)}
+.more dt:first-child{border-top:0;padding-top:0}
+.more dd{font-size:13.5px;padding:3px 0 9px;overflow-wrap:anywhere}
+.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.card-actions .full{grid-column:1/-1}
+.btn{height:44px;border-radius:999px;font-weight:700;font-size:13.5px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:transform .15s var(--ease),opacity .2s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent-bg);color:#fff}
+.btn-secondary{background:var(--surface-2);color:var(--fg);border:1px solid var(--glass-border)}
+.btn-secondary.saved{color:var(--danger-text);background:rgba(198,40,40,.1);border-color:rgba(198,40,40,.25)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.about-box{font-size:14px;line-height:1.55;color:var(--fg-soft)}
+.about-box p{margin-bottom:10px}
+.about-logo-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;padding:12px;border-radius:14px;background:var(--surface-2);border:1px solid var(--glass-border)}
+.about-logo-row svg{width:48px;height:48px;flex:none;overflow:hidden;border-radius:12px}
+.about-logo-row strong{display:block;font-size:15px;color:var(--fg)}
+.about-logo-row span{font-size:12.5px;color:var(--muted)}
+.status-legend{display:flex;flex-direction:column;gap:6px;margin:10px 0 12px}
+.status-legend .leg{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--fg)}
+.leg-dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:800;flex:none}
+.leg-dot.accessible{background:var(--pin-ok)}
+.leg-dot.partial{background:var(--pin-warn);color:#1d1d1f}
+.leg-dot.unavailable{background:var(--pin-danger)}
+.leg-dot.unknown{background:var(--pin-unknown)}
+.about-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;height:44px;border-radius:999px;background:var(--accent-bg);color:#fff;font-weight:700;font-size:14px;margin-top:8px}
+
+/* ПИНЫ */
+.pin{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;border:2.5px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.32);transition:transform .2s var(--ease);cursor:pointer}
+.pin:hover{transform:scale(1.18)}
+.pin[data-status="accessible"]{background:var(--pin-ok);color:#fff}
+.pin[data-status="partial"]{background:var(--pin-warn);color:#1d1d1f}
+.pin[data-status="unavailable"]{background:var(--pin-danger);color:#fff}
+.pin[data-status="unknown"]{background:var(--pin-unknown);color:#fff}
+.pin.selected{transform:scale(1.3);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 35%,transparent),0 4px 14px rgba(0,0,0,.35)}
+
+/* СТАТУС / ОШИБКА КАРТЫ */
+.map-status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;padding:10px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-border);box-shadow:var(--shadow);font-size:13px;color:var(--muted);pointer-events:none;display:flex;align-items:center;gap:10px}
+.spinner{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.map-error{position:absolute;inset:0;z-index:6;display:grid;place-items:center;padding:16px}
+.map-error-card{width:min(340px,100%);padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--glass-border);box-shadow:var(--shadow);text-align:center}
+.map-error-card strong{display:block;font-size:15px;margin-bottom:6px}
+.map-error-card p{font-size:13px;color:var(--muted);margin-bottom:12px}
+.map-error-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.map-error-actions button{height:40px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700}
+.map-tile-notice{position:absolute;left:50%;bottom:calc(80px + var(--safe-b));transform:translateX(-50%);z-index:5;max-width:calc(100% - 24px);padding:8px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-border);box-shadow:var(--shadow);font-size:12px;color:var(--fg);display:flex;align-items:center;gap:10px}
+.map-tile-notice button{height:32px;padding:0 10px;border-radius:999px;background:var(--surface-2);font-weight:700;font-size:12px}
+@media (min-width:769px){.map-tile-notice{bottom:16px}}
+
+/* ПОИСК НА КАРТЕ */
+.map-search-info{position:fixed;left:50%;top:calc(66px + var(--safe-t));transform:translateX(-50%);z-index:19;padding:8px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-border);box-shadow:var(--shadow);font-size:12.5px;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px)}
+.map-search-info button{height:32px;padding:0 10px;border-radius:999px;background:var(--accent-bg);color:#fff;font-weight:700;font-size:12px;flex:none}
+@media (max-width:768px){.map-search-info{top:calc(118px + var(--safe-t))} body.demo-on .map-search-info{top:calc(164px + var(--safe-t))}}
+
+/* ДЕМО-БАННЕР */
+.demo-banner{position:fixed;left:50%;top:calc(66px + var(--safe-t));transform:translateX(-50%);z-index:35;max-width:calc(100vw - 24px);padding:9px 12px;border-radius:14px;background:#fff3cd;color:#5c4400;border:1px solid #f0d58c;box-shadow:var(--shadow);font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:10px}
+.demo-banner button{height:32px;padding:0 10px;border-radius:999px;background:#5c4400;color:#fff;font-weight:700;font-size:12px;flex:none}
+@media (min-width:769px){.demo-banner{top:calc(70px + var(--safe-t))}}
+
+/* ПРИВЕТСТВИЕ */
+.welcome{position:fixed;inset:0;z-index:55;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.32);backdrop-filter:blur(3px)}
+.welcome-card{width:min(420px,100%);padding:24px;border-radius:22px;background:var(--surface);border:1px solid var(--glass-border);box-shadow:var(--shadow);text-align:center}
+.welcome-logo{width:76px;height:76px;margin:0 auto 12px;display:block;overflow:hidden;border-radius:18px}
+.welcome-card h2{font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+.welcome-card p{font-size:14px;color:var(--muted);line-height:1.5;margin-bottom:16px}
+.welcome-actions{display:flex;flex-direction:column;gap:8px}
+.welcome-actions .btn{width:100%}
+
+/* ТОСТ */
+.toast{position:fixed;left:50%;bottom:calc(90px + var(--safe-b));transform:translate(-50%,12px);z-index:70;padding:10px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--glass-border);box-shadow:var(--shadow);font-size:13px;font-weight:600;color:var(--fg);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:calc(100vw - 24px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#mainContent">К содержимому</a>
+
+<!-- ===== ЛОГОТИП САЙТА (точный символ из изображения) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="viaLogoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8dfe3"/>
+      <stop offset="100%" stop-color="#c4cdd2"/>
+    </linearGradient>
+    <symbol id="via-logo-symbol" viewBox="162 162 930 930">
+      <rect x="162" y="162" width="930" height="930" rx="220" fill="url(#viaLogoBg)"/>
+      <g fill="#162c39">
+        <circle cx="625" cy="432" r="50"/>
+        <path d="M 322 316 C 352 415 455 505 585 548 C 625 562 652 588 660 625 C 545 588 420 495 322 316 Z"/>
+        <path d="M 356 492 C 392 545 475 582 585 592 C 618 595 642 608 650 628 C 585 618 465 595 356 492 Z"/>
+        <path d="M 598 504 C 645 496 686 522 700 568 C 712 610 698 655 670 684 C 655 700 645 712 650 724 L 620 724 C 612 700 620 675 640 652 C 662 625 668 585 655 555 C 642 528 622 516 598 504 Z"/>
+        <path d="M 640 674 L 755 674 C 792 674 820 694 836 732 L 872 828 C 878 842 888 846 898 846 C 908 846 914 854 914 864 C 914 876 904 884 892 884 L 868 884 C 842 884 824 868 814 842 L 768 728 L 640 728 Z"/>
+        <path d="M 550 630 A 155 155 0 1 0 707 817" fill="none" stroke="#162c39" stroke-width="60" stroke-linecap="round"/>
+        <path d="M 685 545 C 740 498 805 455 860 450 C 895 447 925 458 950 474 C 920 495 896 535 876 585 C 846 650 782 686 695 690 C 745 668 795 640 832 598 C 852 574 864 550 868 532 C 840 546 805 554 765 558 C 730 562 700 568 695 565 C 692 560 688 552 685 545 Z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="welcome" id="welcome">
+  <div class="welcome-card">
+    <svg class="welcome-logo" aria-hidden="true"><use href="#via-logo-symbol"/></svg>
+    <h2>ВИА · Входы без барьеров в Краснодаре</h2>
+    <p>Идёт сбор данных. Проверенных учреждений пока нет — карта заполняется после обследования входов.</p>
+    <div class="welcome-actions">
+      <button class="btn btn-primary" id="welcomeMapBtn" type="button">Открыть карту</button>
+      <a class="btn btn-secondary" href="https://forms.yandex.ru/u/6b108c441f1eb59bdbed5f0e" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center">Пройти опрос</a>
+    </div>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="brand-pill" title="ВИА — Вход без барьеров">
+    <svg class="brand-icon" aria-hidden="true"><use href="#via-logo-symbol"/></svg>
+    <span>ВИА</span>
+  </div>
+  <label class="search-pill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" id="searchInput" placeholder="Название или адрес" autocomplete="off" aria-label="Поиск учреждений">
+    <button class="search-clear" id="searchClear" type="button" aria-label="Очистить поиск" hidden>×</button>
+  </label>
+  <div class="top-actions">
+    <button class="circle-btn" id="themeBtn" type="button" title="Сменить тему" aria-label="Сменить тему"></button>
+    <button class="circle-btn about-top-btn" id="aboutTopBtn" type="button" title="О проекте" aria-label="О проекте">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    </button>
+  </div>
+</header>
+
+<aside class="control-center" aria-label="Панель управления картой">
+  <div class="cc-row">
+    <button class="cc-btn" id="ccLocate" type="button" title="Показать моё местоположение">
+      <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
+      <span class="cc-label">Локатор</span>
+    </button>
+    <button class="cc-btn" id="ccFav" type="button" title="Избранные учреждения">
+      <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+      <span class="cc-label">Избранное</span>
+    </button>
+  </div>
+  <div class="cc-stats" id="ccStats" hidden>
+    <button class="cc-stat ok" data-filter="accessible" type="button"><span class="val" id="w-ok">0</span><span class="cap">Доступно</span></button>
+    <button class="cc-stat warn" data-filter="partial" type="button"><span class="val" id="w-warn">0</span><span class="cap">Частично</span></button>
+    <button class="cc-stat danger" data-filter="unavailable" type="button"><span class="val" id="w-danger">0</span><span class="cap">Барьер</span></button>
+  </div>
+  <div class="cc-stats-empty" id="ccStatsEmpty" hidden>Идёт сбор данных</div>
+  <button class="cc-demo" id="demoBtn" type="button" aria-pressed="false">Демо-режим</button>
+</aside>
+
+<main id="mainContent">
+  <h1 class="sr-only">ВИА — карта доступности входов в Краснодаре</h1>
+  <div id="map" role="region" aria-label="Карта доступности входов в Краснодаре">
+    <div id="mapCanvas"></div>
+    <div class="map-status" id="mapStatus" hidden><span class="spinner" aria-hidden="true"></span>Загрузка карты…</div>
+    <div class="map-error" id="mapError" hidden>
+      <div class="map-error-card">
+        <strong id="mapErrorTitle">Карта недоступна</strong>
+        <p id="mapErrorText">Проверьте подключение к интернету. Каталог и остальные разделы доступны без карты.</p>
+        <div class="map-error-actions">
+          <button class="btn btn-primary" id="mapRetry" type="button">Повторить</button>
+          <button class="btn btn-secondary" id="mapOpenCatalog" type="button">Открыть каталог</button>
+        </div>
+      </div>
+    </div>
+    <div class="map-tile-notice" id="mapTileNotice" hidden>
+      <span>Не удалось загрузить часть подложки карты</span>
+      <button id="tileRetry" type="button">Повторить</button>
+    </div>
+  </div>
+</main>
+
+<div class="map-search-info" id="mapSearchInfo" hidden>
+  <span id="mapSearchText"></span>
+  <button id="mapSearchOpen" type="button">Открыть каталог</button>
+</div>
+
+<div class="demo-banner" id="demoBanner" hidden>
+  <span>Демонстрационные данные (вымышленные). Не являются результатами обследования.</span>
+  <button id="demoOff" type="button">Выключить</button>
+</div>
+
+<div class="map-fabs">
+  <button class="map-fab" id="homeBtn" type="button" aria-label="Вернуться к центру Краснодара" title="Вернуться к центру Краснодара">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 3l9 8.5"/><path d="M5 10v10h14V10"/></svg>
+  </button>
+  <button class="map-fab" id="zoomInBtn" type="button" aria-label="Приблизить" title="Приблизить">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+  <button class="map-fab" id="zoomOutBtn" type="button" aria-label="Отдалить" title="Отдалить">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+  </button>
+</div>
+
+<section class="sheet" id="listSheet" aria-label="Каталог учреждений" inert aria-hidden="true">
+  <div class="sheet-top">
+    <h2 id="listTitle">Каталог учреждений</h2>
+    <button class="sheet-close" id="sheetClose" type="button" aria-label="Закрыть каталог">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="filters-area" id="filtersArea">
+    <div class="filter-row">
+      <label class="select-wrap">
+        <span class="sr-only">Категория</span>
+        <select id="categoryFilter">
+          <option value="all">Все категории</option>
+          <option value="shop">Магазины</option>
+          <option value="pharmacy">Аптеки</option>
+          <option value="food">Кафе и рестораны</option>
+          <option value="bank">Банки</option>
+          <option value="medical">Медицинские учреждения</option>
+          <option value="other">Другие учреждения</option>
+        </select>
+      </label>
+      <button class="reset-btn" id="resetFilters" type="button" hidden>Сбросить всё</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Фильтр по статусу">
+      <button class="chip active" data-status="all" type="button" aria-pressed="true">Все</button>
+      <button class="chip" data-status="accessible" type="button" aria-pressed="false">Доступен</button>
+      <button class="chip" data-status="partial" type="button" aria-pressed="false">Частично</button>
+      <button class="chip" data-status="unavailable" type="button" aria-pressed="false">Недоступен</button>
+      <button class="chip" data-status="unknown" type="button" aria-pressed="false">Нет данных</button>
+    </div>
+    <details class="more-filters">
+      <summary>Дополнительные фильтры</summary>
+      <label class="check"><input type="checkbox" id="onlySteps"> Без ступеней</label>
+      <label class="check"><input type="checkbox" id="onlyRamp"> Есть пандус</label>
+    </details>
+  </div>
+  <div class="list-count" id="listCount"></div>
+  <div class="list-wrap">
+    <ul class="list" id="list"></ul>
+  </div>
+</section>
+
+<dialog class="card-dialog" id="cardDialog" aria-labelledby="cardTitle">
+  <div class="dialog-inner">
+    <div class="card-head">
+      <h2 id="cardTitle" tabindex="-1"></h2>
+      <button class="card-close" id="cardClose" type="button" aria-label="Закрыть карточку">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="cardBody"></div>
+  </div>
+</dialog>
+
+<dialog class="card-dialog" id="aboutDialog" aria-labelledby="aboutTitle">
+  <div class="dialog-inner">
+    <div class="card-head">
+      <h2 id="aboutTitle" tabindex="-1">О проекте «ВИА»</h2>
+      <button class="card-close" id="aboutClose" type="button" aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="about-box">
+      <div class="about-logo-row">
+        <svg aria-hidden="true"><use href="#via-logo-symbol"/></svg>
+        <div>
+          <strong>ВИА · Вход без барьеров</strong>
+          <span>Интерактивная карта доступности входов Краснодара</span>
+        </div>
+      </div>
+      <p>Проект помогает людям с нарушениями двигательной системы заранее узнать, насколько доступен вход в общественное здание: есть ли ступени, пандус, поручни, широкий дверной проём и кнопка вызова.</p>
+      <p>Сейчас идёт сбор данных. Проверенные учреждения появятся после обследования. Условия внутри помещений мы не проверяем.</p>
+      <p><strong>Методика.</strong> Оцениваем подход и вход. Статус «Доступен» означает, что по нашим критериям вход доступен, но не гарантирует доступность всего здания.</p>
+      <div class="status-legend">
+        <div class="leg"><span class="leg-dot accessible">✓</span> Доступен</div>
+        <div class="leg"><span class="leg-dot partial">◐</span> Частично доступен</div>
+        <div class="leg"><span class="leg-dot unavailable">!</span> Недоступен</div>
+        <div class="leg"><span class="leg-dot unknown">?</span> Недостаточно данных</div>
+      </div>
+      <a class="about-cta" href="https://forms.yandex.ru/u/6b108c441f1eb59bdbed5f0e" target="_blank" rel="noopener">Пройти опрос жителей</a>
+    </div>
+  </div>
+</dialog>
+
+<nav class="dock" aria-label="Основные разделы">
+  <button class="dock-btn active" data-tab="map" type="button" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20 3 17V4l6 3m0 13 6-3m-6 3V7m6 10 6 3V7l-6-3m0 13V4M9 7l6-3"/></svg>
+    <span>Карта</span>
+  </button>
+  <button class="dock-btn" data-tab="catalog" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+    <span>Каталог</span>
+  </button>
+  <button class="dock-btn" data-tab="favorites" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    <span>Избранное</span>
+  </button>
+  <button class="dock-btn" data-tab="about" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    <span>О проекте</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="liveStatus" class="sr-only" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  const HOME = { lng: 38.9753, lat: 45.0355, zoom: 14 };
+  const CATEGORY_NAMES = {
+    shop:"Магазины", pharmacy:"Аптеки", food:"Кафе и рестораны",
+    bank:"Банки", medical:"Медицинские учреждения", other:"Другие учреждения"
+  };
+  const STATUS = {
+    accessible:{label:"Доступен",symbol:"✓",pinBg:"var(--pin-ok)",pinFg:"#fff"},
+    partial:{label:"Частично доступен",symbol:"◐",pinBg:"var(--pin-warn)",pinFg:"#1d1d1f"},
+    unavailable:{label:"Недоступен",symbol:"!",pinBg:"var(--pin-danger)",pinFg:"#fff"},
+    unknown:{label:"Нет данных",symbol:"?",pinBg:"var(--pin-unknown)",pinFg:"#fff"}
+  };
+  const FIELD_LABELS = [
+    ["category","Категория"],["address","Адрес"],["surveyDate","Дата обследования"],
+    ["source","Источник"],["steps","Количество ступеней"],["ramp","Наличие пандуса"],
+    ["rampType","Тип пандуса"],["rampWidthCm","Ширина пандуса, см"],["rampSlopeDeg","Уклон пандуса, °"],
+    ["rampSlopePercent","Уклон пандуса, %"],["handrails","Поручни"],["condition","Состояние"],
+    ["lift","Подъёмная платформа"],["doorWidthCm","Ширина дверного проёма, см"],
+    ["thresholdCm","Высота порога, см"],["doorType","Тип двери"],["callButton","Кнопка вызова"],
+    ["alternateEntrance","Альтернативный вход"],["clearSpace","Свободное пространство"],
+    ["obstacles","Препятствия"],["notes","Замечания"]
+  ];
+
+  const DEMO_DATA = [
+    {id:"demo-1",name:"Поликлиника №3",category:"medical",address:"ул. Красная, 123",lat:45.0355,lng:38.9753,status:"accessible",surveyDate:"",source:"Демо-данные",steps:0,ramp:true,rampType:"стационарный",rampWidthCm:120,rampSlopeDeg:4,rampSlopePercent:7,handrails:true,condition:"хорошее",lift:false,doorWidthCm:90,thresholdCm:2,doorType:"автоматическая",callButton:true,alternateEntrance:false,clearSpace:"есть",obstacles:"нет",notes:"Вымышленный объект"},
+    {id:"demo-2",name:"Аптека «Витебск»",category:"pharmacy",address:"ул. Северная, 45",lat:45.0410,lng:38.9800,status:"partial",surveyDate:"",source:"Демо-данные",steps:2,ramp:true,rampType:"складной",rampWidthCm:80,rampSlopeDeg:8,rampSlopePercent:14,handrails:false,condition:"удовлетворительное",lift:false,doorWidthCm:75,thresholdCm:4,doorType:"ручная",callButton:false,alternateEntrance:false,clearSpace:"ограничено",obstacles:"высокий порог",notes:"Вымышленный объект"},
+    {id:"demo-3",name:"Кафе «Бриз»",category:"food",address:"ул. Мира, 78",lat:45.0300,lng:38.9650,status:"unavailable",surveyDate:"",source:"Демо-данные",steps:3,ramp:false,rampType:"нет",rampWidthCm:null,rampSlopeDeg:null,rampSlopePercent:null,handrails:false,condition:"плохое",lift:false,doorWidthCm:70,thresholdCm:6,doorType:"ручная",callButton:false,alternateEntrance:false,clearSpace:"нет",obstacles:"ступени, узкая дверь",notes:"Вымышленный объект"},
+    {id:"demo-4",name:"Банк «Кубань Кредит»",category:"bank",address:"ул. Красная, 55",lat:45.0380,lng:38.9700,status:"accessible",surveyDate:"",source:"Демо-данные",steps:0,ramp:true,rampType:"стационарный",rampWidthCm:110,rampSlopeDeg:5,rampSlopePercent:8,handrails:true,condition:"хорошее",lift:false,doorWidthCm:95,thresholdCm:1,doorType:"автоматическая",callButton:true,alternateEntrance:true,clearSpace:"есть",obstacles:"нет",notes:"Вымышленный объект"},
+    {id:"demo-5",name:"Магазин «Магнит»",category:"shop",address:"ул. Ставропольская, 200",lat:45.0250,lng:38.9900,status:"partial",surveyDate:"",source:"Демо-данные",steps:1,ramp:true,rampType:"складной",rampWidthCm:75,rampSlopeDeg:9,rampSlopePercent:15,handrails:false,condition:"удовлетворительное",lift:false,doorWidthCm:80,thresholdCm:3,doorType:"ручная",callButton:false,alternateEntrance:false,clearSpace:"ограничено",obstacles:"крутой пандус",notes:"Вымышленный объект"},
+    {id:"demo-6",name:"Детская поликлиника №1",category:"medical",address:"ул. Седина, 12",lat:45.0330,lng:38.9720,status:"accessible",surveyDate:"",source:"Демо-данные",steps:0,ramp:true,rampType:"стационарный",rampWidthCm:130,rampSlopeDeg:3,rampSlopePercent:6,handrails:true,condition:"хорошее",lift:true,doorWidthCm:100,thresholdCm:0,doorType:"автоматическая",callButton:true,alternateEntrance:false,clearSpace:"есть",obstacles:"нет",notes:"Вымышленный объект"},
+    {id:"demo-7",name:"Ресторан «Кавказ»",category:"food",address:"ул. Ленина, 90",lat:45.0420,lng:38.9850,status:"unknown",surveyDate:"",source:"Демо-данные",steps:null,ramp:null,rampType:"",rampWidthCm:null,rampSlopeDeg:null,rampSlopePercent:null,handrails:null,condition:"",lift:null,doorWidthCm:null,thresholdCm:null,doorType:"",callButton:null,alternateEntrance:null,clearSpace:"",obstacles:"",notes:"Вымышленный объект"},
+    {id:"demo-8",name:"Аптека «Апрель»",category:"pharmacy",address:"ул. Тургенева, 138",lat:45.0280,lng:38.9780,status:"accessible",surveyDate:"",source:"Демо-данные",steps:0,ramp:true,rampType:"стационарный",rampWidthCm:100,rampSlopeDeg:5,rampSlopePercent:8,handrails:true,condition:"хорошее",lift:false,doorWidthCm:90,thresholdCm:2,doorType:"автоматическая",callButton:true,alternateEntrance:false,clearSpace:"есть",obstacles:"нет",notes:"Вымышленный объект"},
+    {id:"demo-9",name:"ТЦ «Галерея»",category:"shop",address:"ул. Головатого, 313",lat:45.0440,lng:38.9700,status:"accessible",surveyDate:"",source:"Демо-данные",steps:0,ramp:true,rampType:"стационарный",rampWidthCm:140,rampSlopeDeg:4,rampSlopePercent:7,handrails:true,condition:"хорошее",lift:true,doorWidthCm:110,thresholdCm:0,doorType:"автоматическая",callButton:true,alternateEntrance:true,clearSpace:"есть",obstacles:"нет",notes:"Вымышленный объект"},
+    {id:"demo-10",name:"Библиотека им. Пушкина",category:"other",address:"ул. Красная, 8",lat:45.0400,lng:38.9750,status:"partial",surveyDate:"",source:"Демо-данные",steps:2,ramp:true,rampType:"складной",rampWidthCm:85,rampSlopeDeg:7,rampSlopePercent:12,handrails:true,condition:"удовлетворительное",lift:false,doorWidthCm:85,thresholdCm:3,doorType:"ручная",callButton:false,alternateEntrance:false,clearSpace:"ограничено",obstacles:"ступени",notes:"Вымышленный объект"}
+  ];
+
+  const pref = {
+    read(k, fb){try{return JSON.parse(localStorage.getItem("via:"+k))??fb}catch{return fb}},
+    save(k,v){try{localStorage.setItem("via:"+k,JSON.stringify(v));return true}catch{return false}}
+  };
+
+  const state = {
+    themeMode: pref.read("theme","system"),
+    demoMode: false,
+    activeSection: "map",
+    previousSection: "map",
+    query: "",
+    statusFilter: "all",
+    categoryFilter: "all",
+    onlyZeroSteps: false,
+    onlyRamp: false,
+    userLocation: null,
+    mapReady: false
+  };
+
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement;
+
+  function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+  function norm(s){
+    return String(s??"").toLowerCase().replace(/ё/g,"е").replace(/[.,;:!?()"«»]/g," ").replace(/\s+/g," ").trim();
+  }
+  function normalizeQueryTokens(q){
+    return norm(q).split(" ").filter(t=>t && !["ул","улица","пр","проспект","пер","переулок","д","дом"].includes(t));
+  }
+  function matchesQuery(r,q){
+    if(!q) return true;
+    const nq = norm(q);
+    const nameN = norm(r.name), addrN = norm(r.address);
+    if(nameN.includes(nq) || addrN.includes(nq)) return true;
+    const tokens = normalizeQueryTokens(q);
+    if(!tokens.length) return true;
+    const hay = nameN+" "+addrN;
+    return tokens.every(t=>hay.includes(t));
+  }
+
+  /* ===== ТЕМА ===== */
+  const ICON_SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  const ICON_MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  const ICON_AUTO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>';
+
+  function effectiveDark(){
+    if(state.themeMode==="dark") return true;
+    if(state.themeMode==="light") return false;
+    return matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function updateThemeButton(){
+    const btn = $("themeBtn");
+    const map = {system:["Системная",ICON_AUTO],light:["Светлая",ICON_SUN],dark:["Тёмная",ICON_MOON]};
+    const [label,icon] = map[state.themeMode]||map.system;
+    btn.innerHTML=icon;
+    btn.title="Тема: "+label+". Нажмите, чтобы переключить";
+    btn.setAttribute("aria-label","Тема: "+label+". Переключить тему");
+  }
+  function styleUrl(){
+    return effectiveDark()
+      ? "https://tiles.openfreemap.org/styles/dark"
+      : "https://tiles.openfreemap.org/styles/positron";
+  }
+  function applyTheme(){
+    if(state.themeMode==="system") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", state.themeMode);
+    updateThemeButton();
+    if(map && state.mapReady){
+      try{ map.setStyle(styleUrl(),{diff:false}); }catch{}
+    }
+  }
+  function cycleTheme(){
+    const modes=["system","light","dark"];
+    state.themeMode=modes[(modes.indexOf(state.themeMode)+1)%modes.length];
+    pref.save("theme",state.themeMode);
+    applyTheme();
+    showToast("Тема: "+(state.themeMode==="system"?"Системная":state.themeMode==="light"?"Светлая":"Тёмная"));
+  }
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
+    if(state.themeMode==="system") applyTheme();
+  });
+
+  /* ===== TOAST / LIVE ===== */
+  let toastTimer;
+  function showToast(msg){
+    const t=$("toast");
+    t.textContent=msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>t.classList.remove("show"),3200);
+  }
+  function announce(msg){ $("liveStatus").textContent=msg; }
+
+  /* ===== ДАННЫЕ ===== */
+  function records(){ return state.demoMode ? DEMO_DATA : []; }
+  function isFav(id){ return pref.read("fav:"+id,false)===true; }
+  function setFav(id,v){ return pref.save("fav:"+id,v); }
+  function getFavoritesList(){
+    const q=state.query.trim();
+    return records().filter(r=>isFav(r.id)).filter(r=>matchesQuery(r,q));
+  }
+  function getFilteredList(){
+    const q=state.query.trim();
+    return records().filter(r=>{
+      if(state.statusFilter!=="all" && r.status!==state.statusFilter) return false;
+      if(state.categoryFilter!=="all" && r.category!==state.categoryFilter) return false;
+      if(state.onlyZeroSteps && r.steps!==0) return false;
+      if(state.onlyRamp && r.ramp!==true) return false;
+      return matchesQuery(r,q);
+    });
+  }
+  function hasActiveFilters(){
+    return state.statusFilter!=="all" || state.categoryFilter!=="all" ||
+      state.onlyZeroSteps || state.onlyRamp || state.query.trim().length>0;
+  }
+
+  /* ===== КАРТА ===== */
+  let map=null, userMarker=null, markers=new Map(), mapInitToken=0, mapTileNoticeShown=false;
+  let mapLibPromise=null, mapStyleTimer=null, mapInitStarted=false;
+
+  function ensureMapLib(){
+    if(window.maplibregl) return Promise.resolve(window.maplibregl);
+    if(mapLibPromise) return mapLibPromise;
+    mapLibPromise = new Promise((resolve,reject)=>{
+      if(!document.querySelector('link[data-maplibre-css]')){
+        const link=document.createElement("link");
+        link.rel="stylesheet";
+        link.href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css";
+        link.dataset.maplibreCss="true";
+        document.head.appendChild(link);
+      }
+      document.querySelectorAll('script[data-maplibre-js]').forEach(s=>s.remove());
+      const s=document.createElement("script");
+      s.src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js";
+      s.dataset.maplibreJs="true";
+      s.onload=()=> window.maplibregl ? resolve(window.maplibregl) : reject(new Error("MapLibre не инициализировался"));
+      s.onerror=()=> reject(new Error("CDN недоступен"));
+      document.head.appendChild(s);
+    });
+    return mapLibPromise.catch(err=>{
+      mapLibPromise=null;
+      throw err;
+    });
+  }
+
+  function makeCircleGeoJSON(lng,lat,radiusMeters,points=64){
+    const coords=[];
+    const dLat=radiusMeters/111320;
+    const dLng=radiusMeters/(111320*Math.cos(lat*Math.PI/180));
+    for(let i=0;i<=points;i++){
+      const a=(i/points)*2*Math.PI;
+      coords.push([lng+Math.cos(a)*dLng, lat+Math.sin(a)*dLat]);
+    }
+    return {type:"Feature",geometry:{type:"Polygon",coordinates:[coords]},properties:{}};
+  }
+
+  function updateUserLayer(){
+    if(!map || !state.mapReady) return;
+    const loc=state.userLocation;
+    if(!loc){
+      if(map.getLayer("user-acc-fill")) map.removeLayer("user-acc-fill");
+      if(map.getLayer("user-acc-line")) map.removeLayer("user-acc-line");
+      if(map.getSource("user-acc")) map.removeSource("user-acc");
+      if(userMarker){ userMarker.remove(); userMarker=null; }
+      return;
+    }
+    const geo=makeCircleGeoJSON(loc.lng,loc.lat,Math.max(loc.accuracy,10));
+    const src=map.getSource("user-acc");
+    if(src) src.setData(geo);
+    else map.addSource("user-acc",{type:"geojson",data:geo});
+    if(!map.getLayer("user-acc-fill")) map.addLayer({id:"user-acc-fill",type:"fill",source:"user-acc",paint:{"fill-color":"#0a84ff","fill-opacity":0.16}});
+    if(!map.getLayer("user-acc-line")) map.addLayer({id:"user-acc-line",type:"line",source:"user-acc",paint:{"line-color":"#0a84ff","line-opacity":0.5,"line-width":1.5}});
+    if(!userMarker){
+      const el=document.createElement("div");
+      el.className="user-loc-wrap";
+      el.innerHTML='<div class="user-loc-pulse"></div><div class="user-loc-pulse-2"></div><div class="user-loc-halo"></div><div class="user-loc-core"></div>';
+      userMarker=new window.maplibregl.Marker({element:el,anchor:"center"}).setLngLat([loc.lng,loc.lat]).addTo(map);
+    }else userMarker.setLngLat([loc.lng,loc.lat]);
+  }
+
+  function makePin(record){
+    const el=document.createElement("button");
+    el.type="button";
+    el.className="pin";
+    el.dataset.status=record.status;
+    el.dataset.id=record.id;
+    el.textContent=STATUS[record.status].symbol;
+    el.title=record.name;
+    el.setAttribute("aria-label",record.name+" — "+STATUS[record.status].label);
+    el.addEventListener("click",e=>{e.stopPropagation();openCard(record,el);});
+    return el;
+  }
+  function renderMarkers(){
+    if(!map || !state.mapReady) return;
+    for(const m of markers.values()) m.remove();
+    markers.clear();
+    const list=getFilteredList();
+    for(const r of list){
+      const el=makePin(r);
+      const m=new window.maplibregl.Marker({element:el,anchor:"center"}).setLngLat([r.lng,r.lat]).addTo(map);
+      markers.set(r.id,m);
+    }
+  }
+  function highlightPin(id){
+    for(const [mid,m] of markers){ m.getElement().classList.toggle("selected",mid===id); }
+  }
+
+  function showMapError(err){
+    $("mapStatus").hidden=true;
+    $("mapError").hidden=false;
+    state.mapReady=false;
+    clearTimeout(mapStyleTimer);
+    const msg=String(err&&err.message||"");
+    let title="Не удалось запустить карту";
+    let text="Проверьте подключение к интернету и попробуйте снова. Каталог и остальные разделы доступны без карты.";
+    if(/CDN|MapLibre|script/i.test(msg)){
+      title="Не удалось загрузить библиотеку карты";
+      text="Библиотека карты не загрузилась с CDN. Проверьте доступ к cdn.jsdelivr.net или откройте каталог.";
+    }else if(/WEBGL|WebGL/i.test(msg)){
+      title="Карта не поддерживается браузером";
+      text="Не удалось создать WebGL-контекст. Включите аппаратное ускорение или откройте каталог.";
+    }else if(/style|Style|timeout/i.test(msg)){
+      title="Не удалось загрузить подложку карты";
+      text="Стиль карты не ответил вовремя. Проверьте доступ к tiles.openfreemap.org и попробуйте снова.";
+    }
+    $("mapErrorTitle").textContent=title;
+    $("mapErrorText").textContent=text;
+  }
+
+  function initMap(){
+    const token=++mapInitToken;
+    clearTimeout(mapStyleTimer);
+    $("mapStatus").hidden=false;
+    $("mapStatus").innerHTML='<span class="spinner" aria-hidden="true"></span>Загрузка карты…';
+    $("mapError").hidden=true;
+    $("mapTileNotice").hidden=true;
+    mapTileNoticeShown=false;
+    if(map){ try{map.remove()}catch{} map=null; userMarker=null; markers.clear(); }
+    $("mapCanvas").innerHTML="";
+    state.mapReady=false;
+
+    ensureMapLib().then(ml=>{
+      if(token!==mapInitToken) return;
+      if(typeof ml.supported==="function" && !ml.supported()) throw new Error("WEBGL");
+      map=new ml.Map({
+        container:"mapCanvas",
+        style:styleUrl(),
+        center:[HOME.lng,HOME.lat],
+        zoom:HOME.zoom,
+        minZoom:10,maxZoom:19,
+        attributionControl:false,
+        dragRotate:false,pitchWithRotate:false,touchPitch:false
+      });
+      map.addControl(new ml.AttributionControl({
+        compact:true,
+        customAttribution:"© OpenFreeMap"
+      }),"bottom-right");
+      map.dragRotate?.disable();
+      map.touchZoomRotate?.disableRotation();
+
+      mapStyleTimer=setTimeout(()=>{
+        if(token!==mapInitToken) return;
+        if(!state.mapReady) showMapError(new Error("Map style timeout"));
+      },12000);
+
+      map.on("load",()=>{
+        if(token!==mapInitToken) return;
+        clearTimeout(mapStyleTimer);
+        $("mapStatus").hidden=true;
+        state.mapReady=true;
+        updateUserLayer();
+        renderMarkers();
+      });
+      map.on("style.load",()=>{
+        if(token!==mapInitToken) return;
+        state.mapReady=true;
+        updateUserLayer();
+      });
+      map.on("error",e=>{
+        if(token!==mapInitToken) return;
+        if(!state.mapReady && e && e.error){
+          const msg=String(e.error.message||"");
+          if(/style|Style|404|Failed to fetch|AJAXError/i.test(msg)){
+            clearTimeout(mapStyleTimer);
+            showMapError(new Error("Map style failed: "+msg));
+            return;
+          }
+        }
+        if(e && (e.sourceId||e.tile) && !mapTileNoticeShown){
+          mapTileNoticeShown=true;
+          $("mapTileNotice").hidden=false;
+        }
+      });
+    }).catch(err=>{
+      if(token!==mapInitToken) return;
+      showMapError(err);
+    });
+  }
+
+  function startMapIfNeeded(){
+    if(mapInitStarted) return;
+    mapInitStarted=true;
+    initMap();
+  }
+
+  function requestGeolocation(){
+    if(!navigator.geolocation){ showToast("Геолокация не поддерживается браузером"); return; }
+    showToast("Определяем местоположение…");
+    navigator.geolocation.getCurrentPosition(
+      pos=>{
+        const c=pos.coords;
+        state.userLocation={lng:c.longitude,lat:c.latitude,accuracy:Number.isFinite(c.accuracy)?c.accuracy:50};
+        updateUserLayer();
+        if(map) map.flyTo({center:[c.longitude,c.latitude],zoom:16,duration:700});
+        if(state.userLocation.accuracy>1000) showToast("Позиция приблизительная: погрешность около "+Math.round(c.accuracy)+" м");
+        else showToast("Местоположение определено");
+      },
+      err=>{
+        state.userLocation=null;
+        updateUserLayer();
+        const msg=(err&&err.code===1)?"Нет доступа к геолокации":"Не удалось определить местоположение";
+        showToast(msg+". Можно вернуться к центру Краснодара.");
+      },
+      {enableHighAccuracy:true,timeout:8000,maximumAge:30000}
+    );
+  }
+
+  /* ===== СПИСОК / ФИЛЬТРЫ ===== */
+  const listSheet=$("listSheet"), listEl=$("list"), listTitle=$("listTitle"), listCount=$("listCount"), chipsEl=$("chips");
+  const categoryFilter=$("categoryFilter"), resetFiltersBtn=$("resetFilters"), onlySteps=$("onlySteps"), onlyRamp=$("onlyRamp");
+  let sheetOpen=false, sheetTrigger=null;
+
+  function updateListCount(shown,total,isFavMode){
+    if(isFavMode) listCount.textContent="Избранных: "+shown;
+    else if(total===0) listCount.textContent="Пока нет проверенных мест";
+    else if(shown===total && !hasActiveFilters()) listCount.textContent="Всего: "+total;
+    else listCount.textContent="Показано "+shown+" из "+total;
+  }
+
+  function updateResetVisibility(){
+    resetFiltersBtn.hidden = !(hasActiveFilters());
+  }
+
+  function renderList(list,mode){
+    listEl.innerHTML="";
+    if(mode==="favorites") updateListCount(list.length,records().length,true);
+    else updateListCount(list.length,records().length,false);
+
+    if(!list.length){
+      if(mode==="favorites"){
+        if(state.query.trim()){
+          const li=document.createElement("li");
+          li.className="empty-state";
+          li.innerHTML="<strong>Ничего не найдено в избранном</strong><span>Попробуйте изменить запрос или открыть каталог.</span>";
+          listEl.append(li);
+        }else{
+          const li=document.createElement("li");
+          li.className="empty-state";
+          li.innerHTML="<strong>В избранном пока пусто</strong><span>Сохраняйте учреждения из карточки, чтобы быстро их найти.</span>";
+          const btn=document.createElement("button");
+          btn.type="button"; btn.className="empty-btn"; btn.textContent="Открыть каталог";
+          btn.addEventListener("click",()=>openSheet("catalog",btn));
+          li.append(btn);
+          listEl.append(li);
+        }
+      }else if(records().length===0){
+        const li=document.createElement("li");
+        li.className="empty-state";
+        li.innerHTML="<strong>Пока нет проверенных учреждений</strong><span>Идёт сбор данных. Проверенные места появятся после обследования входов.</span>";
+        const survey=document.createElement("a");
+        survey.className="empty-btn"; survey.href="https://forms.yandex.ru/u/6b108c441f1eb59bdbed5f0e"; survey.target="_blank"; survey.rel="noopener"; survey.textContent="Пройти опрос";
+        const demo=document.createElement("button");
+        demo.type="button"; demo.className="empty-btn secondary"; demo.textContent="Включить демо-режим";
+        demo.addEventListener("click",()=>setDemoMode(true));
+        li.append(survey,demo);
+        listEl.append(li);
+      }else{
+        const li=document.createElement("li");
+        li.className="empty-state";
+        li.innerHTML="<strong>Ничего не найдено</strong><span>Попробуйте изменить запрос или сбросить фильтры.</span>";
+        const reset=document.createElement("button");
+        reset.type="button"; reset.className="empty-btn"; reset.textContent="Сбросить фильтры";
+        reset.addEventListener("click",resetAllFilters);
+        li.append(reset);
+        listEl.append(li);
+      }
+      return;
+    }
+
+    for(const r of list){
+      const li=document.createElement("li");
+      const btn=document.createElement("button");
+      btn.type="button"; btn.className="result"; btn.dataset.id=r.id;
+      const st=STATUS[r.status];
+      btn.innerHTML=
+        '<span class="dot" style="background:'+st.pinBg+'"></span>'+
+        '<span class="body">'+
+          '<span class="name">'+esc(r.name)+'</span>'+
+          '<span class="addr">'+esc(r.address)+'</span>'+
+          '<span class="status-text '+r.status+'">'+esc(st.label)+'</span>'+
+        '</span>'+
+        '<svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+      btn.addEventListener("click",()=>openCard(r,btn));
+      li.append(btn);
+      listEl.append(li);
+    }
+  }
+
+  function updateDockActive(section){
+    document.querySelectorAll(".dock-btn").forEach(b=>{
+      const active=b.dataset.tab===section;
+      b.classList.toggle("active",active);
+      if(active) b.setAttribute("aria-current","page");
+      else b.removeAttribute("aria-current");
+    });
+  }
+
+  function openSheet(mode,trigger){
+    sheetOpen=true;
+    sheetTrigger=trigger||document.activeElement;
+    state.activeSection=mode;
+    listSheet.inert=false;
+    listSheet.setAttribute("aria-hidden","false");
+    listSheet.classList.add("open");
+    if(mode==="catalog"){
+      listTitle.textContent="Каталог учреждений";
+      $("filtersArea").hidden=false;
+      renderList(getFilteredList(),"catalog");
+    }else{
+      listTitle.textContent="Избранное";
+      $("filtersArea").hidden=true;
+      renderList(getFavoritesList(),"favorites");
+    }
+    updateDockActive(mode);
+    hideMapSearchInfo();
+  }
+
+  function closeSheet(restoreFocus=true){
+    if(!sheetOpen) return;
+    sheetOpen=false;
+    listSheet.classList.remove("open");
+    listSheet.inert=true;
+    listSheet.setAttribute("aria-hidden","true");
+    state.activeSection="map";
+    updateDockActive("map");
+    if(restoreFocus && sheetTrigger && sheetTrigger.isConnected) sheetTrigger.focus();
+    sheetTrigger=null;
+  }
+
+  function updateMapSearchInfo(shown){
+    const info=$("mapSearchInfo");
+    if(state.activeSection!=="map" || !state.query.trim()){
+      info.hidden=true; return;
+    }
+    const total=records().length;
+    $("mapSearchText").textContent = total===0
+      ? "Идёт сбор данных · найдено: 0"
+      : "Найдено: "+shown;
+    info.hidden=false;
+  }
+  function hideMapSearchInfo(){ $("mapSearchInfo").hidden=true; }
+
+  function applyFilters(){
+    const list=getFilteredList();
+    updateResetVisibility();
+    if(map && state.mapReady) renderMarkers();
+    if(state.activeSection==="catalog" && sheetOpen){
+      renderList(list,"catalog");
+    }else if(state.activeSection==="favorites" && sheetOpen){
+      renderList(getFavoritesList(),"favorites");
+    }
+    if(state.activeSection==="map") updateMapSearchInfo(list.length);
+    else hideMapSearchInfo();
+  }
+
+  function setStatusFilter(val){
+    state.statusFilter=val;
+    chipsEl.querySelectorAll(".chip").forEach(ch=>{
+      const active=ch.dataset.status===val;
+      ch.classList.toggle("active",active);
+      ch.setAttribute("aria-pressed",String(active));
+    });
+    applyFilters();
+  }
+  function resetAllFilters(){
+    state.statusFilter="all"; state.categoryFilter="all";
+    state.onlyZeroSteps=false; state.onlyRamp=false; state.query="";
+    categoryFilter.value="all"; onlySteps.checked=false; onlyRamp.checked=false;
+    $("searchInput").value=""; $("searchClear").hidden=true;
+    setStatusFilter("all");
+  }
+
+  /* ===== СТАТИСТИКА ===== */
+  function updateStats(){
+    const all=records();
+    const stats=$("ccStats"), empty=$("ccStatsEmpty");
+    if(!all.length){
+      stats.hidden=true; empty.hidden=false; return;
+    }
+    stats.hidden=false; empty.hidden=true;
+    $("w-ok").textContent=all.filter(r=>r.status==="accessible").length;
+    $("w-warn").textContent=all.filter(r=>r.status==="partial").length;
+    $("w-danger").textContent=all.filter(r=>r.status==="unavailable").length;
+  }
+
+  /* ===== ДЕМО ===== */
+  function setDemoMode(on){
+    state.demoMode=!!on;
+    $("demoBanner").hidden=!state.demoMode;
+    document.body.classList.toggle("demo-on",state.demoMode);
+    $("demoBtn").setAttribute("aria-pressed",String(state.demoMode));
+    $("demoBtn").textContent=state.demoMode?"Демо включено":"Демо-режим";
+    updateStats();
+    updateWelcome();
+    applyFilters();
+  }
+
+  /* ===== ПРИВЕТСТВИЕ ===== */
+  function updateWelcome(){
+    const dismissed=sessionStorage.getItem("viaWelcomeDismissed")==="1";
+    const show=records().length===0 && !state.demoMode && !dismissed;
+    $("welcome").hidden=!show;
+    if(!show) startMapIfNeeded();
+  }
+
+  /* ===== КАРТОЧКА ===== */
+  const cardDialog=$("cardDialog"), cardTitle=$("cardTitle"), cardBody=$("cardBody");
+  let cardRecord=null, cardTrigger=null;
+
+  function valueLabel(value,field){
+    if(value===null||value===undefined||value==="") return "Не проверено";
+    if(field==="category" && CATEGORY_NAMES[value]) return CATEGORY_NAMES[value];
+    const measurements=new Set(["steps","rampWidthCm","rampSlopeDeg","rampSlopePercent","doorWidthCm","thresholdCm"]);
+    const yesNo=new Set(["ramp","handrails","lift","callButton","alternateEntrance"]);
+    if(measurements.has(field)){
+      if(!Number.isFinite(value)||value<0) return "Не проверено";
+      return new Intl.NumberFormat("ru").format(value);
+    }
+    if(yesNo.has(field)){
+      if(typeof value!=="boolean") return "Не проверено";
+      return value?"Да":"Нет";
+    }
+    return String(value);
+  }
+
+  function openCard(record,trigger){
+    cardRecord=record;
+    cardTrigger=trigger||document.activeElement;
+    cardDialog.dataset.id=record.id;
+    cardTitle.textContent=record.name;
+    const st=STATUS[record.status];
+    const mainKeys=new Set(["category","address","surveyDate","source","steps","ramp","doorWidthCm","thresholdCm","callButton","handrails"]);
+    const rest=FIELD_LABELS.filter(([k])=>!mainKeys.has(k));
+
+    let html='';
+    html+='<div class="status-badge"><span class="dot" style="background:'+st.pinBg+'"></span>'+esc(st.label)+'</div>';
+    html+='<div class="card-address-row"><div class="card-address">'+esc(record.address)+'</div><button class="copy-btn" id="copyAddr" type="button">Скопировать</button></div>';
+    html+='<div class="metrics-grid">'+
+      '<div class="metric"><div class="metric-label">Ступени</div><div class="metric-value">'+esc(valueLabel(record.steps,"steps"))+'</div></div>'+
+      '<div class="metric"><div class="metric-label">Пандус</div><div class="metric-value">'+esc(valueLabel(record.ramp,"ramp"))+(record.rampType?' · '+esc(record.rampType):'')+'</div></div>'+
+      '<div class="metric"><div class="metric-label">Ширина двери</div><div class="metric-value">'+esc(valueLabel(record.doorWidthCm,"doorWidthCm"))+' см</div></div>'+
+      '<div class="metric"><div class="metric-label">Порог</div><div class="metric-value">'+esc(valueLabel(record.thresholdCm,"thresholdCm"))+' см</div></div>'+
+      '<div class="metric"><div class="metric-label">Поручни</div><div class="metric-value">'+esc(valueLabel(record.handrails,"handrails"))+'</div></div>'+
+      '<div class="metric"><div class="metric-label">Кнопка вызова</div><div class="metric-value">'+esc(valueLabel(record.callButton,"callButton"))+'</div></div>'+
+    '</div>';
+    html+='<details class="more"><summary>Все замеры и примечания</summary><dl>';
+    for(const [key,label] of rest){
+      html+='<dt>'+esc(label)+'</dt><dd>'+esc(valueLabel(record[key],key))+'</dd>';
+    }
+    html+='</dl></details>';
+
+    const demo=state.demoMode || String(record.id).startsWith("demo-");
+    const saved=isFav(record.id);
+    html+='<div class="card-actions">'+
+      '<button class="btn btn-primary" id="cardShowMap" type="button">Показать на карте</button>'+
+      '<button class="btn btn-secondary '+(saved?"saved":"")+'" id="cardFav" type="button">'+(saved?"★ В избранном":"☆ В избранное")+'</button>'+
+      '<button class="btn btn-secondary full" id="cardYandex" type="button" '+(demo?'disabled title="Недоступно для демонстрационных данных"':'')+'>Открыть вход в Яндекс Картах</button>'+
+    '</div>';
+
+    cardBody.innerHTML=html;
+
+    $("copyAddr").addEventListener("click",()=>{
+      const text=record.address||"";
+      if(navigator.clipboard && window.isSecureContext){
+        navigator.clipboard.writeText(text).then(()=>showToast("Адрес скопирован"),()=>showToast("Не удалось скопировать адрес"));
+      }else showToast("Копирование недоступно в этом браузере");
+    });
+
+    $("cardFav").addEventListener("click",e=>{
+      const next=!isFav(record.id);
+      const ok=setFav(record.id,next);
+      if(!ok){ showToast("Не удалось сохранить в браузере. Избранное не изменено."); return; }
+      e.currentTarget.classList.toggle("saved",next);
+      e.currentTarget.textContent=next?"★ В избранном":"☆ В избранное";
+      if(state.activeSection==="favorites" && sheetOpen) renderList(getFavoritesList(),"favorites");
+    });
+
+    $("cardShowMap").addEventListener("click",()=>{
+      cardDialog.close();
+      closeSheet(false);
+      startMapIfNeeded();
+      if(map && state.mapReady){
+        map.flyTo({center:[record.lng,record.lat],zoom:16,duration:650});
+        setTimeout(()=>highlightPin(record.id),350);
+      }
+    });
+
+    const yandexBtn=$("cardYandex");
+    if(!demo && yandexBtn){
+      yandexBtn.addEventListener("click",()=>{
+        window.open("https://yandex.ru/maps/?pt="+record.lng+","+record.lat+"&z=17&l=map","_blank","noopener");
+      });
+    }
+
+    cardDialog.showModal();
+    cardTitle.focus();
+  }
+
+  cardDialog.addEventListener("close",()=>{
+    if(cardTrigger && cardTrigger.isConnected) cardTrigger.focus();
+    cardRecord=null; cardTrigger=null;
+    highlightPin(null);
+  });
+  cardDialog.addEventListener("click",e=>{
+    if(e.target!==cardDialog) return;
+    const r=cardDialog.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) cardDialog.close();
+  });
+  $("cardClose").addEventListener("click",()=>cardDialog.close());
+
+  /* ===== О ПРОЕКТЕ ===== */
+  const aboutDialog=$("aboutDialog");
+  let aboutTrigger=null;
+  function openAbout(trigger){
+    aboutTrigger=trigger||document.activeElement;
+    state.previousSection=state.activeSection==="about"?"map":state.activeSection;
+    updateDockActive("about");
+    aboutDialog.showModal();
+    $("aboutTitle").focus();
+  }
+  aboutDialog.addEventListener("close",()=>{
+    updateDockActive(state.previousSection||"map");
+    if(aboutTrigger && aboutTrigger.isConnected) aboutTrigger.focus();
+    aboutTrigger=null;
+  });
+  aboutDialog.addEventListener("click",e=>{
+    if(e.target!==aboutDialog) return;
+    const r=aboutDialog.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) aboutDialog.close();
+  });
+  $("aboutClose").addEventListener("click",()=>aboutDialog.close());
+
+  /* ===== ОБРАБОТЧИКИ ===== */
+  $("themeBtn").addEventListener("click",cycleTheme);
+  $("aboutTopBtn").addEventListener("click",()=>openAbout($("aboutTopBtn")));
+  $("ccLocate").addEventListener("click",()=>{ startMapIfNeeded(); requestGeolocation(); });
+  $("ccFav").addEventListener("click",e=>openSheet("favorites",e.currentTarget));
+  $("demoBtn").addEventListener("click",()=>setDemoMode(!state.demoMode));
+  $("demoOff").addEventListener("click",()=>setDemoMode(false));
+  $("homeBtn").addEventListener("click",()=>{
+    startMapIfNeeded();
+    if(map && state.mapReady) map.flyTo({center:[HOME.lng,HOME.lat],zoom:HOME.zoom,duration:600});
+  });
+  $("zoomInBtn").addEventListener("click",()=>map?.zoomIn());
+  $("zoomOutBtn").addEventListener("click",()=>map?.zoomOut());
+  $("mapRetry").addEventListener("click",()=>{ initMap(); });
+  $("mapOpenCatalog").addEventListener("click",e=>openSheet("catalog",e.currentTarget));
+  $("tileRetry").addEventListener("click",()=>{
+    $("mapTileNotice").hidden=true; mapTileNoticeShown=false;
+    if(map && state.mapReady) try{map.setStyle(styleUrl(),{diff:false})}catch{}
+  });
+  $("sheetClose").addEventListener("click",()=>closeSheet());
+  $("welcomeMapBtn").addEventListener("click",()=>{
+    sessionStorage.setItem("viaWelcomeDismissed","1");
+    $("welcome").hidden=true;
+    startMapIfNeeded();
+  });
+
+  document.querySelectorAll(".dock-btn").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const tab=btn.dataset.tab;
+      if(tab==="map"){ closeSheet(); updateDockActive("map"); state.activeSection="map"; hideMapSearchInfo(); startMapIfNeeded(); }
+      else if(tab==="catalog"){ if(sheetOpen && state.activeSection==="catalog") closeSheet(); else openSheet("catalog",btn); }
+      else if(tab==="favorites"){ if(sheetOpen && state.activeSection==="favorites") closeSheet(); else openSheet("favorites",btn); }
+      else if(tab==="about"){ openAbout(btn); }
+    });
+  });
+
+  document.querySelectorAll(".cc-stat").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      setStatusFilter(btn.dataset.filter);
+      openSheet("catalog",btn);
+    });
+  });
+
+  chipsEl.querySelectorAll(".chip").forEach(ch=>{
+    ch.addEventListener("click",()=>setStatusFilter(ch.dataset.status));
+  });
+  categoryFilter.addEventListener("change",()=>{
+    state.categoryFilter=categoryFilter.value; applyFilters();
+  });
+  onlySteps.addEventListener("change",()=>{
+    state.onlyZeroSteps=onlySteps.checked; applyFilters();
+  });
+  onlyRamp.addEventListener("change",()=>{
+    state.onlyRamp=onlyRamp.checked; applyFilters();
+  });
+  resetFiltersBtn.addEventListener("click",resetAllFilters);
+
+  let searchTimer;
+  $("searchInput").addEventListener("input",()=>{
+    state.query=$("searchInput").value;
+    $("searchClear").hidden=!state.query;
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilters,120);
+  });
+  $("searchClear").addEventListener("click",()=>{
+    $("searchInput").value=""; state.query=""; $("searchClear").hidden=true;
+    $("searchInput").focus();
+    applyFilters();
+  });
+  $("mapSearchOpen").addEventListener("click",e=>openSheet("catalog",e.currentTarget));
+
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape" && !cardDialog.open && !aboutDialog.open && sheetOpen) closeSheet();
+  });
+
+  /* ===== СТАРТ ===== */
+  updateThemeButton();
+  applyTheme();
+  updateStats();
+  updateWelcome();
+  updateResetVisibility();
+})();
+</script>
+</body>
+</html>
